@@ -4,7 +4,7 @@ export default function Tasks() {
 
   useEffect(() => { // useEffect se izvršava kad se komponenta prikaže
   async function fetchTasks() { // Definišemo asinhronu funkciju za dohvat podataka sa servera
-      const res = await fetch("http://localhost:5000/api/tasks");
+      const res = await fetch("https://mern-tasker-backend.onrender.com/api/tasks");
       const data = await res.json(); // Pretvaramo JSON u JS niz/objekat
       setTasks(data);                //Upisujemo podatke u state (u varijablu tasks)
 
