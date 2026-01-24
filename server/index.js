@@ -6,6 +6,7 @@ import Task from "./models/Task.js";
 import authRoutes from "./routes/auth.js";
 import auth from "./middleware/auth.js";
 import requireRole from "./middleware/requireRole.js";
+const app = express();
 app.use("/api/auth", authRoutes);
 
 
@@ -18,7 +19,7 @@ mongoose.connect(process.env.MONGO_URL)
 
 
 
-const app = express();
+
 app.use(cors());
 app.use(express.json());
 
