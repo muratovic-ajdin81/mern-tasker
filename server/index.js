@@ -32,7 +32,7 @@ app.get("/api/hello", (req, res) => {
 
 // Admin-only test ruta (za 403 scenarije)
 app.get("/api/admin/ping", auth, requireRole("admin"), (req, res) => {
-  res.status(200).json({ ok: true, message: "Admin access OK" });
+  res.status(201).json({ ok: true, message: "Admin access OK" });
 });
 
 
